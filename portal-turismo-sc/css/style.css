@@ -1,0 +1,31 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  color: #212529;
+}
+
+.bg-primary-custom {
+  background: linear-gradient(135deg, #0b3954 0%, #087e8b 100%);
+}
+
+.carousel-img {
+  height: 72vh;
+  min-height: 420px;
+  max-height: 680px;
+  object-fit: cover;
+  filter: brightness(0.85);
+}
+
+.destination-card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  overflow: hidden;
+}
+
+.destination-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.destination-card img {
+  height: 220px;
+  object-fit: cover;
+}
